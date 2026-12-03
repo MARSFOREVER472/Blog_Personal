@@ -49,7 +49,9 @@
 **_Ejemplo de categorías:_**
 
 - **_"Recetas rápidas"_**
+  
 - **_"Tecnología del día a día"_**
+  
 - **_"Estilo de vida saludable"_**
   
 ### **_5. Sobre Mí (o Sobre el Blog)_**
