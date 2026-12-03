@@ -33,8 +33,11 @@
 **_Formato:_**
 
 - **_Tarjetas con título._**
+  
 - **_Imagen destacada._**
+  
 - **_Breve resumen._**
+  
 - **_Enlace al post completo._**
 
 **_Orden cronológico._**
