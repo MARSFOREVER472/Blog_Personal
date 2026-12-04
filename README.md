@@ -73,6 +73,7 @@
 **_Elementos:_**
 
 - **_Nombre, correo electrónico, mensaje._**
+  
 - **_Botón "Enviar"._**
   
 ### **_7. Pie de Página (Footer)_**
