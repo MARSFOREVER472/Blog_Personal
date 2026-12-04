@@ -99,6 +99,7 @@
 **_Ejemplo:_**
 
 - **_Blog de recetas: tonos cálidos como naranjas, rojos y beige._**
+  
 - **_Blog de tecnología: tonos fríos como azules, grises y blancos._**
   
 ### **_Tipografía:_**
