@@ -61,7 +61,9 @@
 **_Contenido:_**
 
 - **_Foto tuya o del equipo detrás del blog._**
+  
 - **_Breve biografía._**
+  
 - **_Enlace a tu historia completa._**
   
 ### **_6. Formulario de Contacto_**
