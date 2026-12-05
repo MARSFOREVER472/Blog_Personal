@@ -116,4 +116,5 @@
 ### **_Diseño general:_**
 
 - **_Minimalista: Espacios en blanco, líneas claras._**
+  
 - **_Dinámico: Animaciones ligeras, interacciones al pasar el mouse._**
