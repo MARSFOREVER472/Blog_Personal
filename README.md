@@ -4,7 +4,7 @@
 
 ### **_1. Encabezado (Header):_**
 
-**_Incluye el logo, nombre del blog y un menú de navegación._**
+**_Esto incluye el logo, nombre del blog y un menú de navegación._**
 
 **_Elementos clave:_**
 
