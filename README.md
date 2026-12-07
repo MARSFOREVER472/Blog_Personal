@@ -26,7 +26,7 @@
   
 - **_Botón de llamada a la acción (e.g., "Leer más" o "Ver publicaciones")._**
 
-### **_3. Publicaciones Recientes_**
+### **_3. Publicaciones Recientes:_**
 
 **_Muestra las últimas entradas del blog._**
 
