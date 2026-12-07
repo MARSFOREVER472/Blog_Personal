@@ -42,7 +42,7 @@
 
 **_Orden cronológico._**
 
-### **_4. Categorías y/o Temas Populares_**
+### **_4. Categorías y/o Temas Populares:_**
 
 **_Organiza el contenido para facilitar la navegación._**
 
