@@ -118,4 +118,4 @@
 
 - **_Minimalista: Espacios en blanco, líneas claras._**
   
-- **_Dinámico: Animaciones ligeras, interacciones al pasar el mouse._**
+- **_Dinámico: Animaciones ligeras, interacciones al pasar el cursor con el mouse._**
