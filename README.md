@@ -94,7 +94,7 @@
 
 ### **_Paleta de colores:_**
 
-**_Elige colores coherentes con el tema del blog._**
+**_Esto elige colores coherentes con el tema del blog._**
 
 **_Ejemplo:_**
 
